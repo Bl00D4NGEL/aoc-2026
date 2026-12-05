@@ -13,6 +13,7 @@ import (
 	// Solutions are automatically added when you run: aoc-go generate <year> <day>
 	_ "aoc-2026/solutions/2026/day01"
 	_ "aoc-2026/solutions/2026/day02"
+	_ "aoc-2026/solutions/2026/day03"
 )
 
 func main() {
