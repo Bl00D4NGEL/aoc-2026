@@ -1,1 +1,1 @@
-# Expected output for part 2
+16
