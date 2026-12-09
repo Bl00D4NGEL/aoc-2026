@@ -19,6 +19,7 @@ import (
 	_ "aoc-2026/solutions/2026/day06"
 	_ "aoc-2026/solutions/2026/day07"
 	_ "aoc-2026/solutions/2026/day08"
+	_ "aoc-2026/solutions/2026/day09"
 )
 
 func main() {
